@@ -1,0 +1,285 @@
+header{
+      position: fixed;
+  width: 100vw; 
+  height: 100px;
+  background: #121212;
+  z-index: 100;
+   
+}
+
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left:15px ;
+    margin-right:15px ;
+     background: #121212;
+     height: 90%;
+
+
+}
+
+li{
+    list-style: none;
+}
+
+ul{
+display: flex;
+}
+
+.MenuIcono{
+    display: none;
+    color: #FFFFFF;
+}
+
+.MenuResponsive{
+    display: none;
+}
+
+.izquierda{
+display: flex;
+gap: 2rem; 
+padding: 0;
+margin: 0;
+cursor: pointer;
+font-size: small;
+}
+
+
+
+.menuDerecha{
+    display: flex;
+    gap: 2rem;
+    font-size: x-large;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.logo{
+    width: 80px;
+    height: 80px;
+      z-index: 3;
+      margin-top: 10px;
+}
+
+
+
+.izquierda  li a:hover::after{
+    transform: scaleX(1);
+}
+
+.izquierda li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: #ffffff;
+    border-radius: 5px;
+    transform-origin: left;
+    transform: scaleX(0);
+    transition: transform .6s;
+}
+
+.menuDerecha li a{
+     transition: color 0.3s ease; 
+     color: #FFFFFF;
+}
+
+.menuDerecha li a:hover{
+     color: #868686;
+}
+
+
+.izquierda a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: large;
+    position: relative;
+}
+
+
+
+
+@media(max-width:1024px){
+    .izquierda{
+        gap: 1rem;
+    }
+}
+
+@media(max-width:800px){
+ 
+    .izquierda{
+       display: none;
+    }
+
+    .menuDerecha{
+        display: none;
+    }
+    .MenuIcono{
+        display: block;
+        font-size: x-large;
+           cursor: pointer;
+    }
+
+    .MenuResponsive.Active{
+        right: 0; 
+    }
+
+    .MenuResponsive{
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+        margin-top: 0px;
+        display: flex;
+        flex-direction: column;
+           height: 100vh;
+        width: 150px;
+  background: rgba(18, 18, 18, 0.95); /* fondo oscuro semi-transparente */
+  color: #FFFFFF;
+        border-radius: 1%;
+        right: -100%;
+        transition: right 0.4s ease-in-out;
+        box-shadow: -4px 0 15px rgba(0, 0, 0, 0.3);
+        cursor: pointer;
+         transition: right 0.4s ease, backdrop-filter 0.3s ease;
+             box-shadow: -4px 0 20px rgba(0, 0, 0, 0.5);
+             overflow-y: auto;
+                 scroll-behavior: smooth;
+           
+    }
+
+    .MenuResponsive::-webkit-scrollbar{
+            width: 6px;
+    }
+
+    .MenuResponsive::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.MenuResponsive::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.MenuResponsive {
+    scrollbar-width: thin;
+    scrollbar-color: #888 transparent;
+}
+
+    .MenuResponsive li{
+        display:flex ;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: small;
+        margin-top: 33px;
+      
+    } 
+
+    .IconClose{
+        position: absolute;
+        top: 0;
+        right: 0;
+        font-size:x-large;
+        color: #ffffff;
+    }
+
+
+
+      .MenuResponsive li a{
+        position: relative;
+        transition: color 0.3s ease; 
+        text-decoration: none;
+        color: #FFFFFF;
+    }
+
+
+    .MenuResponsive li a:hover {
+  color: #d8d7d7; 
+}
+        
+
+    
+}
+
+
+
+
+
+
+.dropdwon{
+    position: relative;
+    padding: 0;
+}
+
+.dropdownMenu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    border: 1px solid rgb(202, 202, 202);
+    display: flex;
+    background: #FFFFFF;
+    width: 570px;
+    padding: 20px;
+    z-index: 10;
+    gap: 1.5rem;
+      box-shadow: 0 -4px 6px rgba(0,0,0,0.2);
+
+      opacity: 0;
+        transform: translateY(10px); 
+  pointer-events: none; 
+  transition: opacity 0.3s ease, transform 0.3s ease;
+
+    
+
+}
+.dropdownColumn{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+   padding: 0;
+ 
+}
+
+.dropdownColumn ul{
+    display: flex;
+    flex-direction: column;
+      align-items: flex-start;
+      padding: 0;
+      gap: 1rem;
+}
+
+strong{
+    font-weight: 200;
+    color: rgb(92, 92, 92);
+}
+
+.dropdownColumn .All{
+ color: rgb(92, 92, 92);
+}
+
+
+.dropdwon:hover .dropdownMenu{
+    opacity: 1;
+    display: flex;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+
+@media(max-width){
+    .logo{
+        width: 60px;
+        height: 60px;
+    }
+
+    .MenuResponsive{
+        width: 200px;
+    padding: 1.5rem;
+    }
+}

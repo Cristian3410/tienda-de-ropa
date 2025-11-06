@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rock+Salt&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Knewave&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rock+Salt&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Knewave&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rock+Salt&family=Rubik+Dirt&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Knewave&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rock+Salt&family=Rubik+Dirt&display=swap');
+
+
+@font-face {
+  font-family: "GraffitiJedagraphicx";
+  src: url("./assets/fonts/GRAFITI-jedagraphicx.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  
+}
+
+
+
+
+#root {
+ max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+  font-family: "Rock Salt", cursive;
+  background: #121212;
+}
+
+
+
+.icon{
+   font-size: 1.8rem; /* tamaño del ícono */
+  color: #ffffff; /* color del ícono */
+  background: rgba(255, 255, 255, 0.1); /* fondo translúcido */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* borde sutil */
+  border-radius: 50%; /* forma circular */
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body{
+   margin: 0;        
+  padding: 0;
+    background: #121212;
+}

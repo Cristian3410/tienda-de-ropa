@@ -1,0 +1,105 @@
+.ContainerPrincipal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 60px;
+  background: #121212;
+  color: #ffffff;
+  width: 100%;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* --- REDES SOCIALES --- */
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid #2a2a2a;
+  border-bottom: 1px solid #2a2a2a;
+  background: #181818;
+  transition: background 0.3s ease;
+   font-family: "Rock Salt", cursive;
+}
+
+.social p {
+  margin-right: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.social a {
+  font-size: 1.4rem;
+  color: #ffffff;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social a:hover {
+  color: #f5b301;
+  transform: translateY(-2px);
+}
+
+/* --- SECCIÓN DE INFORMACIÓN --- */
+.Box3 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+  border-top: 1px solid #2a2a2a;
+  border-bottom: 1px solid #2a2a2a;
+  background: #121212;
+}
+
+.Box3 p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  margin: 0;
+  border-right: 1px solid #2a2a2a;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+   font-family: "Rock Salt", cursive;
+}
+
+.Box3 p:nth-child(even) {
+  border-right: none; /* 🔹 quita línea del borde derecho */
+}
+
+.Box3 p:hover {
+  background: #1f1f1f;
+}
+
+.icono {
+  font-size: 1rem;
+  color: #f5b301;
+  margin-right: 8px;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .Box3 {
+    grid-template-columns: 3fr;
+  }
+
+  .Box3 p {
+    justify-content: flex-start;
+    padding: 12px 16px;
+    font-size: 0.9rem;
+     font-family: "Rock Salt", cursive;
+  }
+
+  .social {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.6rem;
+  }
+}

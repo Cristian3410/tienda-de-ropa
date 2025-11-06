@@ -1,0 +1,49 @@
+.Container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap; /* 🔹 permite adaptarse en pantallas pequeñas */
+  background: #121212;
+  color: #ffffff;
+  padding: 1.5rem 0;
+  border-top: 1px solid #2a2a2a;
+ font-family: "Rock Salt", cursive;
+  text-align: center;
+}
+
+/* --- Cada bloque (dirección, horario, correo) --- */
+.Container div {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.Container div:hover {
+  color: #f5b301; /* Dorado sutil al pasar el cursor */
+  transform: translateY(-3px);
+}
+
+/* --- Íconos --- */
+.Container svg {
+  font-size: 1.2rem;
+}
+
+/* --- Responsividad --- */
+@media (max-width: 768px) {
+  .Container {
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1.2rem 0;
+  }
+
+  .Container div {
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+
+  .Container svg {
+    font-size: 1rem;
+  }
+}
